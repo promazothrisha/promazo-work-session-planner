@@ -1,0 +1,14 @@
+credentials.json
+token.json
+client_secret*.json
+
+venv/
+venv2/
+.venv/
+
+__pycache__/
+*.pyc
+
+.DS_Store
+.env
+.streamlit/secrets.toml
